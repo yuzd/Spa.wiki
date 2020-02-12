@@ -69,3 +69,16 @@ Excute(sql,param) | string，object | 执行db的 insert,update,delete语句，�
 我在实际业务中还这么用过：
 
 先从redis里面取，如果redis没有我就从db里面取了放进redis！这样就比较灵活，而且效率也很高！！
+
+
+### 全局配置功能
+
+全局配置提供一个json编辑器，配置的json信息，可以直接在html 用 @Model.Env.XXX 的方式使用
+
+![image](https://images4.c-ctrip.com/target/zb0n1d000001ecyi2A1A5.png)
+
+例如：我上面配置了一个 test ： “111”
+
+![image](https://images4.c-ctrip.com/target/zb0t1d000001edy4k6841.png)
+
+![image](https://images4.c-ctrip.com/target/zb0a1d000001ef7zxF6A0.png)
