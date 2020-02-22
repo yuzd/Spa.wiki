@@ -1,19 +1,23 @@
-本系统预制了 log组件 redis组件 db组件，如果还有其他需要也可以自行扩展
+本系统预制了 log组件 redis组件 db组件 http组件，如果还有其他需要也可以自行扩展
 
 前面我们介绍了log组件。
 使用方式： 
 
 ```js
 
+//DB访问组件
 var db = server.create('SQL', {
   type:'mysql',
   db:'Server=xxxxx;Port=3306;Database=xx;Uid=xxx;Pwd=ddddd;charset=utf8;SslMode=none'
 });
 
+//打印log组件
 var log = server.create('LOG');
 
+//访问redis组件
 var redis = server.create('REDIS', {db:'localhost:6379'});
 
+//访问http组件
 var http = server.create('HTTP', {
   url:'https://www.baidu.com',
   header:{
