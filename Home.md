@@ -7,4 +7,5 @@ Welcome to the Spa wiki!
 - 可以快速回滚到上一个版本
 - 可以设置环境变量供SSR功能使用
 - 服务端脚本提供执行日志 redis db三大组件打造强大的基于js的ssr服务端运行脚本功能
+- 权限管理，给予casbin的RABC
 
